@@ -5,12 +5,12 @@ import { Button } from '@/components/ui/Button';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Home | Next.js App',
-  description: 'Welcome to our Next.js 14 application with form validation, dashboard, and dark mode',
-  keywords: ['next.js', 'react', 'typescript', 'dashboard', 'form'],
+  title: 'Home | Aawiz App',
+  description: 'Welcome to our Aawiz App application with form validation, dashboard, and dark mode',
+  keywords: ['Aawiz App', 'react', 'typescript', 'dashboard', 'form'],
   openGraph: {
-    title: 'Home | Next.js App',
-    description: 'Welcome to our Next.js 14 application',
+    title: 'Home | Aawiz Appp',
+    description: 'Welcome to our Aawiz App application',
     type: 'website',
   },
 };

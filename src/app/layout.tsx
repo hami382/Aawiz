@@ -15,19 +15,19 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js App | Home",
-  description: "A modern Next.js application with form validation, dashboard, and dark mode support",
-  keywords: ["next.js", "react", "typescript", "dashboard", "form", "dark mode"],
-  authors: [{ name: "Next.js App" }],
+  title: "Aawiz App App | Home",
+  description: "A modern Aawiz application with form validation, dashboard, and dark mode support",
+  keywords: ["Aawiz App", "react", "typescript", "dashboard", "form", "dark mode"],
+  authors: [{ name: "Aawiz App App" }],
   openGraph: {
-    title: "Next.js App",
-    description: "A modern Next.js application with form validation, dashboard, and dark mode support",
+    title: "Aawiz App App",
+    description: "A modern Aawiz App application with form validation, dashboard, and dark mode support",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Next.js App",
-    description: "A modern Next.js application with form validation, dashboard, and dark mode support",
+    title: "Aawiz App App",
+    description: "A modern Aawiz App application with form validation, dashboard, and dark mode support",
   },
 };
 
